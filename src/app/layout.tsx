@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
-import { ThemeProvider } from '@/lib/theme-provider'
+import { Providers } from '@/components/providers/Providers'
+
 import './globals.css'
 
 const inter = Inter({ 
@@ -40,9 +41,11 @@ export default function RootLayout({
   return (
     <html lang="en" suppressHydrationWarning>
       <body className={inter.className}>
-        <ThemeProvider>
-          {children}
-        </ThemeProvider>
+        <Providers>
+            <main>{children}</main>
+        </Providers>
+            
+          
       </body>
     </html>
   )

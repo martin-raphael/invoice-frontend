@@ -7,7 +7,7 @@ import { CtaSection } from '@/components/landing/cta-section'
 export default function Home() {
   return (
     <div className="min-h-screen bg-background-light dark:bg-background-dark transition-colors duration-200">
-      <Header />
+     <Header/>
       <main>
         <HeroSection />
         <FeaturesSection />

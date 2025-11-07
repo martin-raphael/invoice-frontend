@@ -47,12 +47,12 @@ export function Header() {
           {/* Desktop Actions */}
           <div className="hidden md:flex items-center space-x-4">
             <ThemeToggle />
-            <Link href="/login">
+            <Link href="/auth/login">
               <Button variant="ghost" size="sm">
                 Sign In
               </Button>
             </Link>
-            <Link href="/register">
+            <Link href="/auth/register">
               <Button variant="primary" size="sm">
                 Get Started
               </Button>
@@ -88,12 +88,12 @@ export function Header() {
                 </a>
               ))}
               <div className="flex flex-col space-y-2 pt-4">
-                <Link href="/login" onClick={() => setIsMenuOpen(false)}>
+                <Link href="/auth/login" onClick={() => setIsMenuOpen(false)}>
                   <Button variant="outline" className="w-full">
                     Sign In
                   </Button>
                 </Link>
-                <Link href="/register" onClick={() => setIsMenuOpen(false)}>
+                <Link href="/auth/register" onClick={() => setIsMenuOpen(false)}>
                   <Button variant="primary" className="w-full">
                     Get Started
                   </Button>
